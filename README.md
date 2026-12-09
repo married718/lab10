@@ -65,12 +65,6 @@
 
 https://github.com/married718/lab10
 
-
-## Ссылка на репозиторий
-
-https://github.com/married718/lab10
-
-
 ## Сборка и запуск
 
     make
